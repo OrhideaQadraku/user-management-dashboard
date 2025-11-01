@@ -1,0 +1,106 @@
+.user-list-view h2 {
+    margin-top: 0;
+    margin-bottom: 20px;
+    font-size: 1.8em;
+    color: #333;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 10px;
+}
+
+.search-input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-size: 1em;
+}
+
+.user-table {
+    width: 100%;
+    border-collapse: collapse;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    background-color: white;
+}
+
+.user-table th, .user-table td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+.user-table thead th {
+    background-color: #f8f8f8;
+    color: #555;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 0.9em;
+}
+
+.user-table th.sortable {
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+.user-table th.sortable:hover {
+    background-color: #eef;
+}
+.user-table th.sortable span {
+    margin-left: 5px;
+}
+
+.user-table tbody tr:hover {
+    background-color: #f5f9ff;
+}
+
+.actions-cell {
+    white-space: nowrap;
+}
+
+.action-link {
+    display: inline-block;
+    padding: 5px 10px;
+    margin-right: 5px;
+    border-radius: 4px;
+    font-size: 0.9em;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.2s, color 0.2s;
+    border: none;
+}
+
+.view-btn {
+    background-color: #007bff;
+    color: white;
+}
+.view-btn:hover {
+    background-color: #0056b3;
+}
+
+.delete-btn {
+    background-color: #dc3545;
+    color: white;
+}
+.delete-btn:hover {
+    background-color: #c82333;
+}
+
+.edit-btn {
+    background-color: #ffc107;
+    color: #333;
+    margin-right: 5px;
+}
+.edit-btn:hover {
+    background-color: #e0a800;
+}
+.no-results {
+    text-align: center;
+    padding: 20px;
+    color: #777;
+    font-style: italic;
+}
+.table-responsive {
+    overflow-x: auto;
+    width: 100%;
+    margin-bottom: 20px;
+}
